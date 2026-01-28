@@ -1,0 +1,51 @@
+.swiggy{
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(228, 91, 41);
+}
+
+.hello{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.get{
+    height: 5vh;
+    width: 5vw;
+    border-radius: 5px;
+    border-color: aliceblue;
+}
+.sign{
+    height: 5vh;
+    width: 5vw;
+    border-color: black;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+
+    display: flex;
+    flex-direction: row;
+}
+.hi{
+    display: flex;
+    direction: row;height: 10vh;
+    width: 20vw;
+    border-color: black;
+    margin: 10px;
+
+    height: 8vh;
+    width: 20vw;
+    border-radius: 5px;
+    border-color: aliceblue;
+}
+
+
+.laxmi{
+    border-radius: 50px;
+}

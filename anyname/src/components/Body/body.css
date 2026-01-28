@@ -1,0 +1,51 @@
+    .main-container{
+    font-size: larger;
+    display: flex;
+    
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    background-color:  rgb(228, 91, 41);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+
+}
+.enter{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    size: 20px;
+    color: brown;
+}
+.items{
+    justify-content:center;
+    align-items:end;
+    display: flex;
+    flex-direction: row;
+    size: 20px;
+    color: brown;
+}
+.image{
+    height: 200px;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+.code{
+display: flex;
+flex-direction: row;
+
+}
+.dog{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+}
